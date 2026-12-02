@@ -1,0 +1,11 @@
+
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+waste_history.db
+uploads/*
+!uploads/.gitkeep
+model/
+.env
